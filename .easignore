@@ -1,0 +1,26 @@
+# Ignore everything heavy
+backend/**
+backend-py/**
+node_modules/**
+android/**
+ios/**
+
+# Python & ML files
+*.pt
+*.pth
+*.h5
+*.pkl
+*.zip
+
+# Virtual env
+.venv/**
+__pycache__/**
+
+# Expo / logs
+.expo
+*.log
+
+# Git
+.git
+.gitignore
+README.md
